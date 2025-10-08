@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  font-size: 18px; /* semua tulisan ikut ni */
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(rgba(0,0,50,0.4), rgba(0,0,50,0.4)), 
+              url("../images/pantai.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: black;
+}
+
+nav {
+  background: #0077b6;
+  padding: 12px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+nav a {
+  color: white;
+  margin: 0 18px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffdd00;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #90e0ef;
+  border-radius: 10px;
+  margin: 25px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* tajuk utama */
+header h1 {
+  margin-bottom: 10px;
+  color: #03045e;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: #0077b6; 
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #023e8a;
+  transform: scale(1.05);
+}
+
+main {
+  margin: 30px auto;
+  max-width: 1000px;
+  padding: 0 15px;
+}
+
+main ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+main li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main li:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* tajuk isi */
+main h2 {
+  font-size: 22px;
+  font-family: Verdana, sans-serif;
+  color: #222;
+  text-align: center;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: block;
+  width: fit-content;
+  margin: 0 auto 15px auto;
+}
+
+main p {
+  line-height: 1.7;
+  color: #f9f9f9;
+  font-family: "arial", sans-serif;
+  text-align: justify;
+}
+
+main img {
+  border-radius: 10px;
+  margin: 12px auto;
+  max-width: 100%;
+  display: block;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 15px;
+  background: #0077b6;
+  color: white;
+  border-radius: 8px;
+}
+
+/* ==== Contact Form Styling ==== */
+form {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #ffdd00;
+  text-align: left;
+}
+
+form input, 
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 6px;
+}
+
+form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+form button {
+  background: #0077b6;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #023e8a;
+  transform: scale(1.05);
+}
+
+.contact-info, 
+.contact-map {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.contact-info h2, 
+.contact-map h2 {
+  color: #222;
+  margin-bottom: 12px;
+}
